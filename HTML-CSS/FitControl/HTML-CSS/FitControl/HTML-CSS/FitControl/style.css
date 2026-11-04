@@ -1,0 +1,215 @@
+
+/* CONFIGURAÇÕES GERAIS */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f0f3f8;
+    color: #172334;
+}
+
+/* ESTRUTURA PRINCIPAL */
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* MENU LATERAL */
+.sidebar {
+    width: 190px;
+    background-color: #172638;
+    color: white;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 30px 20px;
+}
+
+.sidebar h2 {
+    font-size: 18px;
+    margin-bottom: 35px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.sidebar a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 5px;
+}
+
+.sidebar a:hover {
+    background-color: #263d57;
+    border-radius: 5px;
+}
+
+/* CONTEÚDO PRINCIPAL */
+.conteudo {
+    flex: 1;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 25px;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 25px;
+}
+
+.titulo h1 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.titulo p {
+    color: #718096;
+    font-size: 13px;
+}
+
+/* USUÁRIO */
+.usuario {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 13px;
+}
+
+.avatar {
+    width: 36px;
+    height: 36px;
+
+    background-color: #172638;
+    color: white;
+
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-weight: bold;
+}
+
+/* INDICADORES */
+.indicadores {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    margin-bottom: 25px;
+}
+
+.card {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+
+    padding: 20px;
+    width: 155px;
+}
+
+.card h2 {
+    font-size: 23px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    font-size: 13px;
+    color: #718096;
+}
+
+/* HORÁRIOS */
+.horarios {
+    background-color: white;
+    border: 1px solid #dddddd;
+    border-radius: 8px;
+
+    padding: 20px;
+}
+
+.horarios h2 {
+    font-size: 18px;
+    margin-bottom: 18px;
+}
+
+.atividade {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #f0f3f8;
+
+    padding: 14px;
+    margin-bottom: 10px;
+
+    border-radius: 5px;
+    font-size: 13px;
+}
+
+.atividade:last-child {
+    margin-bottom: 0;
+}
+
+/* RODAPÉ */
+.rodape {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-top: auto;
+    padding-top: 15px;
+
+    border-top: 1px solid #dddddd;
+
+    color: #718096;
+    font-size: 11px;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 600px) {
+
+    .sidebar {
+        width: 130px;
+        padding: 20px 10px;
+    }
+
+    .conteudo {
+        padding: 15px;
+    }
+
+    .cabecalho {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .card {
+        flex: 1 1 130px;
+    }
+
+    .atividade {
+        gap: 8px;
+        font-size: 11px;
+    }
+
+    .rodape {
+        gap: 10px;
+        flex-wrap: wrap;
+    }
+
+}
